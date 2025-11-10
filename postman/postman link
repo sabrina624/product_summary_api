@@ -1,0 +1,25 @@
+# Product API
+
+This API is used to manage product information such as product details and units of measurement (UOM).
+
+## Endpoints
+
+### 1. GET All Products
+- **Method:** GET  
+- **URL:** `https://mailnts.informatixsystems.com:8443/ords/intern/products/all`  
+- **Description:** Used to display the list of all products or filter them by product ID, name, category, or UOM.
+
+### 2. Add New Product
+- **Method:** POST  
+- **URL:** `https://mailnts.informatixsystems.com:8443/ords/intern/products/add`  
+- **Description:** Used to add a new product to the database.
+
+### 3. Delete Product
+- **Method:** DELETE  
+- **URL:** `https://mailnts.informatixsystems.com:8443/ords/intern/products/delete`  
+- **Description:** Used to delete a product from the database by its product ID.
+
+### 4. Update Product
+- **Method:** POST  
+- **URL:** `https://mailnts.informatixsystems.com:8443/ords/intern/products/update`  
+- **Description:** Used to update the details of an existing product.
